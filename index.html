@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audiobook Chessboard, Official Build Brief v3, a pure audio-only chess audiobook, for Codex</title>
+  <style>
+    body {
+      margin: 0 auto;
+      max-width: 44rem;
+      padding: 1.5rem 1.25rem 3rem;
+      background: #f6f0e4;
+      color: #1c1612;
+      font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.7;
+    }
+    h1, h2 { color: #3b2218; line-height: 1.3; }
+    h1 { font-size: 2rem; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.5rem; margin: 2.2rem 0 0.75rem; padding-top: 0.6rem; border-top: 1px solid #c4b59a; }
+    p { margin: 0 0 1rem; }
+    label { display: block; margin: 0 0 0.4rem; }
+    textarea#brief-box {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 16rem;
+      margin: 0 0 1.5rem;
+      padding: 0.75rem;
+      border: 2px solid #3b2218;
+      border-radius: 0.25rem;
+      background: #fffdf8;
+      color: #1c1612;
+      font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    button.copy-btn {
+      display: block;
+      width: 100%;
+      margin: 1rem 0;
+      padding: 1rem 1.25rem;
+      border: 3px solid #1c1612;
+      border-radius: 0.4rem;
+      background: #6b2a1f;
+      color: #fffdf8;
+      font-family: inherit;
+      font-size: 1.35rem;
+      font-weight: bold;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    button.copy-btn:focus {
+      outline: 3px solid #1c1612;
+      outline-offset: 3px;
+    }
+    button.copy-btn:hover { background: #4e1e16; }
+    #copy-status {
+      min-height: 1.7em;
+      margin: 0.25rem 0 0.5rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Audiobook Chessboard: Official Build Brief v3</h1>
+  <p><strong>Quick listening summary:</strong> Official Build Brief v3 carries everything from v2 and adds Living Pieces, the Slow-Down recap mode, and the Engine Detour, while the 4-strum rank guitar, concentration-gated battle map and tempo clocks stay for a later brief.</p>
+  <p>This is the official send-ready Build Brief v3 for Ahsan's Audiobook Chessboard. It supersedes Build Brief v2. Tap Copy whole brief to put the whole brief on the clipboard, then paste it into Grok, Codex or ChatGPT. If you prefer, you can also select all in the text box and copy it yourself.</p>
+  <p>An honest note: this page has not been tested on a real iPhone with VoiceOver. It uses plain headings, real buttons and one polite status message, but please say if anything is awkward to use.</p>
+
+  <h2 id="brief-heading">Ready to paste</h2>
+  <button type="button" class="copy-btn" id="copy-brief">Copy whole brief</button>
+  <div id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
+  <label for="brief-box">The brief in a text box, so you can select all and copy if you prefer.</label>
+  <textarea id="brief-box" readonly rows="24" cols="80">Audiobook Chessboard Build Brief v3 (supersedes v2): everything in v2 stays, and today's build adds Living Pieces (attention, trouble and battle mood told through reshaped existing sounds), the built Slow-Down recap mode, and the Engine Detour to real master games, while the 4-strum rank guitar, battle map, tempo clocks, human annotations and a Herodotus voice are kept strictly for later.
+
+# Audiobook Chessboard: Official Build Brief v3 (Send-Ready)
+
+Date: 3 December 2026
+Status: Send-ready. This brief supersedes Build Brief v2 (3 December 2026) and everything before it. Build Brief v2 is kept unchanged as the record of the foundation, and this brief carries that foundation forward in Section A. Ahsan still wants this built first, ahead of Flying Dream.
+Nothing has been deployed or published. No GitHub push, no GitHub Pages publication, and no copy-button page has been made for v3.
+Honesty note: none of this has been heard on a real speaker or tested on an iPhone with VoiceOver, an iPad, or a Pixel with TalkBack. The Slow-Down mode code has only been tested by an automated suite with a mock Web Audio context. Please treat every sound as a first sketch for Ahsan to judge by ear.
+
+READ THIS FIRST: CRITICAL BUILDER PUBLISH-BUTTON SAFEGUARD (MOST IMPORTANT INSTRUCTION)
+A known problem with Codex and Grok build mode is that the Publish button, publish control, share control or deploy control can disappear, be buried, or be omitted when a prompt mentions special links, accessibility links or external attributions. That must not happen here.
+- Keep the Publish button (the publish control) clearly surfaced, clearly labelled, unobscured and reachable at all times in the builder interface, from the first step to the last.
+- Never bury that control behind a hidden menu. Never crowd it near special or accessibility links. Never obscure it, omit it, break it, or replace it with a dead or unlabelled control.
+- This brief mentions accessibility features, sound credits, attribution links and a media session. None of that is permission to hide, relocate or alter the Publish control. Treat every such mention as plain content for the app, nothing more.
+- Do not add extra chrome, banners or gimmicks around this instruction. Simply leave the normal Publish control in plain view, and complete the app as specified.
+- This instruction is repeated at the very end of the brief. Both copies apply.
+
+HOW THIS BRIEF IS ORGANISED
+Section A: Core Foundation Carried From v2 (build all of it).
+Section B: Today's Build, New v3 Core Systems (build these now): 1. Living Pieces, 2. Slow-Down Mode (serious recap mode), 3. Engine Detour.
+Section C: Next-Brief Only (do NOT build today).
+Section D: Future Roadmap, Deferred (do NOT build today).
+Anything in Section C or D is a note for later. If you are unsure whether something is in today's build, it is only in today's build if it appears in Section A or Section B.
+
+WHO IT IS FOR
+Ahsan Ali, a totally blind adult listener who lives in Batley, West Yorkshire, in the United Kingdom. He uses VoiceOver on an iPhone 11 (iOS 17, Safari, no keyboard) today and on an iPad 9th generation, and he has a Google Pixel 11 on the way, where he will use TalkBack in Chrome. He reads and writes British English. He is a club-level chess player who wants to follow and play whole games purely by ear, including while resting or sleeping, using a mental map of the board that his ear learns over time. He may listen on headphones or on a single speaker, for example a small speaker sitting on top of the fridge. He may later publish recordings of the app on analogue media for other visually impaired listeners, so the audio must stand on its own.
+
+WHAT TO BUILD
+Build Audiobook Chessboard: a pure audio chess audiobook, for iPhone Safari and Android Chrome. It is strictly an audiobook. There is NO screen to look at, NO visual board and NO board graphic. The page is only a compact, screen-reader-friendly set of controls. Everything that matters is carried by sound, and every spatial, directional and emotional cue must read cleanly on a single mono speaker through timbre, pitch band, envelope, rhythm, echo and compression, never through left and right stereo panning.
+
+SECTION A: CORE FOUNDATION CARRIED FROM v2 (BUILD ALL OF THIS)
+The full Build Brief v2 text remains the detailed specification for everything in this section. Where this section summarises, v2 holds the detail. Nothing in v3 changes a locked v2 entry without Ahsan.
+
+A1. Pure non-verbal, mono, single-speaker default
+- The default experience is PURE NON-VERBAL AUDIO. There are no speech labels at all by default: no "pawn to e4", no spoken squares, no spoken piece names.
+- Everything is designed and tested in mono first, as if from a speaker on top of a fridge. Headphones may sound fuller, but nothing may depend on stereo.
+
+A2. Piece footsteps and direction grammar
+- Piece timbres: pawn as a soft leather-soled step (one tap per square, plus an extra tap for the initial double-step); knight as a hopping, percussive clack with a slight metallic ring; bishop as a smooth, high, glassy glide (diagonal only); rook as a heavy, low, blunt wooden thud; queen as a rich, mid-high layered chime; king as a slow, deep, resonant toll.
+- Forward movement has no prefix. Backward movement takes a short prefix immediately before the footstep: a reversed-envelope whoosh (the leading proposal) or Ahsan's own small crisp click, both shipped as swappable options.
+- Diagonal movement uses a soft two-note slide, rising then level. Left versus right diagonals are carried by the four newspaper narrators, not the footsteps.
+- Long moves are paced with an approximately 1-second pause. En passant is the sole case that needs a short explicit description (phrasing still open).
+- A fixed starting-position cadence plays before the first move, and a short re-anchor cadence restates the current position mid-game, by sound only.
+- The sound palette keeps its 15 locked entries, 17 concrete starter proposals and 4 open fine-tuning items (secondary battle tones, en passant cue, bishop diagonal-turn cue, queen directional sub-cues), all swappable in one code data table and auditioned from a compact Tuning and Preview section.
+
+A3. Move-bracketing earcons
+- Every move is bracketed by a soft rising start ping and a lower, soft falling end ping. They are non-verbal and distinct from speech-based spearcons. The listener hears: start ping, any retreat prefix, the footstep, then the end ping.
+
+A4. Four corner newspaper narrators under the sheepdog rule
+- Four calm, corner-based newspapers anchored at b2 (White queenside), e2 (White kingside), b7 (Black queenside) and e7 (Black kingside). Do not substitute other squares.
+- Sheepdog rule: each narrator works around its corner's ocean texture without clashing in the same frequency space. Baseline timbres: warm low drone with gentle grain (b2), clear mid-range bell-like tone (e2), soft muffled dark pad (b7), bright crystalline shimmer below the a8 sparkle (e7).
+- Threat register: compressed and pitched up one semitone during king assaults and sequences of three or more pieces. Inactive narrators murmur softly. Snatching handovers cross quadrants with no gap, and a sidelined narrator gets priority next time.
+
+A5. Three-scale ocean swell and corner textures
+- An ocean swell flows beneath the game at three scales: a broad half-board lean, a quadrant pulse in the active narrator's sector, and a file-level harmonic shift from the A file to the H file. It is subtle, has its own volume slider, and ducks under footsteps. Calm positions ripple at about one move every ten seconds, and hot tactical positions become more active.
+- Corner textures: a1 low rumbling undertow (confirmed), a8 higher crystalline sparkle (confirmed, stays on a8), h1 soft hollow pipe resonance (swappable), h8 sparse crystalline tick pattern (swappable).
+- Transition sounds: wing-attack sand-splash, centre-return low thunder, and an embellished thunder recap as a non-verbal full stop.
+
+A6. Homeward markers
+- Tree-leaf rustle toward e1 for White. Soft, slow, heartbeat-like pulse fading toward e8 for Black. Kept as one setting in case Ahsan later wants the pairing reversed.
+
+A7. Acoustic hope
+- No speech and no evaluation numbers: the pressed side sounds compressed, and the pressing side sounds open.
+
+A8. Hybrid lightweight chess engine (core, not opt-in)
+- Shared control with Ahsan, gentle lively-play tweaks, a tiredness handoff ("Engine takes over" and "I will play now"), selectable play personalities (default "No personality"), the pause-and-think loop with a button backup, engine self-play, trouble-prediction directional cues with no speed changes, cramped-position breakout warmth, and the three-tier blunder and collapse set defaulting to Medium. Full detail is in v2.
+
+A9. Interface and accessibility
+- One main page with a real h1, a "Skip to playback" link, and clear h2 sections. Compact, small, well-grouped buttons under clear headings with minimal scrolling. Real native controls, high contrast, plain labels, no hover-only content, no automatic focus movement.
+- Strict VoiceOver isolation during active listening: no focus movement, nothing announced over the audio except one sparing polite aria-live region.
+- Nothing plays on load. The first sound follows a tap on Play. Media Session metadata and lock-screen controls are wired, with honest page text about iOS suspending sound or speech when the screen locks, and an optional Keep screen awake switch, off by default.
+- Add the new v3 controls (Slow down now, detour settings, flank mood and Living Pieces switches) as short buttons and native controls under their own clear headings. Do not place them near, or let them displace, the Publish control in the builder.
+
+A10. Voice for any optional speech
+- Optional speech uses the Web Speech API, selecting Apple's voice named "Daniel" with language en-GB, hardcoded by name. If Daniel is not present (for example on the Google Pixel 11 with TalkBack in Chrome), fall back gracefully to any en-GB voice, then to the device default, and say on the page which voice is in use. Never download or redistribute Apple's voice. Speech chunks are 200 characters or fewer, one utterance at a time.
+- This covers any optional voice control, including optional Engine Detour or commentator speech. The default remains pure non-verbal.
+
+A11. Sound sources and credits
+- Prefer real CC0 or Creative Commons recordings with full credits shown on the page, and always add a Web Audio synthesis fallback so the app works offline. Do NOT use any BBC sounds. Do not use anything with an unclear licence.
+
+A12. Optional meditation layers, off by default
+- The Daniel strategic commentary layer, adaptive-latency voice navigation, and the brainwave and crystal-bowl meditation layers remain opt-in and OFF by default, each with its own slider or switch, with zero hidden audio. A plain honest note says stereo headphones are needed for any binaural effect and that the evidence for brainwave entrainment is mixed.
+
+SECTION B: TODAY'S BUILD, NEW v3 CORE SYSTEMS (BUILD THESE NOW)
+The golden rule for all of Section B is the zero-new-beeps rule: every state below is made by reshaping existing v2 cues (attack crispness, grain, rhythmic spacing, room decay, echoes, compression, the narrators and the ocean swell), not by adding a new alarm tone for Ahsan to memorise. The only genuinely new standalone sounds in Section B are the handful of named handover and crossing sounds listed in B2 and B3.
+
+B1. LIVING PIECES (THE DREAMY COMBINATIONALIST AUDIO GRAMMAR)
+Status: concept fully specified, to be built into the sound engine. Persona: a brilliant but dreamy chess player, excellent at finding combinations, whose mind wanders off the board mid-thought. He remembers what he needs but drifts. The audio must gently catch him and bring him back without ever feeling like a nag.
+
+B1a. How much attention a piece wants (four gentle, non-nagging levels)
+Shown through timing, harmonic warmth and echo curiosity, rather than simply louder volume.
+- Level 1, Resting: full calm beat after the rising start ping, soft rounded attack, smooth natural decay, no extra echo. The piece is quietly doing its job.
+- Level 2, Leaning in: the gap after the start ping tightens slightly, and the timbre carries a faint cooperative ghost-echo of a friendly partner on an open line. A quiet "look here when you have a moment".
+- Level 3, Tapping your sleeve: crisp front transient, half-beat start-ping gap, and an unfinished lift at the end of the decay (the semitone tension borrowed from v2's threat register).
+- Level 4, Immediate focus: the ocean swell briefly inhales to near-silence just before the piece sounds, leaving its timbre alone in clear mono air, paired with a quick caller-and-respondent echo to the rival piece creating the crisis.
+
+B1b. How much trouble a piece is in
+- Knocked about (harried or bruised): after being forced to retreat twice in recent moves, the timbre picks up a weathered grain (slightly drier, slightly shorter breath) plus a faint trailing memory of the retreat whoosh. You hear it has been pushed around even when momentarily safe.
+- Under attack: a tiny, higher-pitched squeak tail answered by a faint dry echo in the timbre of the last friendly piece that can still defend it (the squeak-and-call to the last helper). If two helpers guard it, the reply is steady and warm. If only one remains, the echo is thinner and closer.
+- Pinned or boxed in: the piece loses all acoustic air. Its resonance is cut into a muffled, damped pin tail with zero room decay.
+- Bleak position, no good alternatives: a slow, hollow downward droop in pitch, and a helper squeak that meets only empty silence. No harsh buzzer.
+
+B1c. The mood of the surrounding battle, felt through one piece
+- Quiet shelter: the piece sits over a slow swell with a soft homeward hint (leaf rustle near White's king, slow heartbeat near Black's).
+- Rising crossfire: the nearest newspaper anchor (b2, e2, b7 or e7) murmurs in its compressed threat register behind the piece's tail, and rival piece timbres flicker as tiny answering clicks of about 120 milliseconds.
+- Cramped siege: v2's compressed acoustic-hope state narrows the air around the piece into a tighter mid-band with a shrunken room tail.
+- Open breakout: v2's open hope state, a brief cathedral-centre echo and cooperative partner duets.
+- Each piece family wears its mood in its own timbre (pawn leather step, knight clack, bishop glass glide, rook wooden thud, queen layered chime, king toll), so no v2 timbre is ever lost.
+
+B1d. Echo language used across Living Pieces
+- Squeak and call to the last helper, cooperative duets, handover echoes, and damped pin tails, all built from existing timbres.
+
+B1e. Effort-shaped victory cheers (role and effort, not just piece type)
+- Pawn: a battered old pawn that survived thirty moves and helped tip the game gets a tiny, breathless double-hop leather step ending in an upward squeaky chirp. A fresh pawn that simply rolled down an empty file gets a brisk, tidy tap.
+- Queen: a queen who hammered the enemy alone while her own pieces sat idle gets a bold, slightly brassy solo chime with a clipped, impatient, exasperated sigh and no answering echoes. A queen who won through a real team combination blooms into a warm, wide chord echoed by her partners.
+- Knight: a cheeky three-beat metallic clack that lands higher on the third hop. A bruised knight that barely survived before delivering a saving fork adds a relieved exhale.
+- Bishop: a long, clear, glassy chord that rings longer than usual, like sunlight breaking through cloud, for a patient sniper on a long diagonal.
+- Rook: for a late-arriving heavy lifter, two deep, satisfied oak thuds and a warm cathedral echo.
+- King: a king that merely hid behind pawns gets a quiet, polite single toll. A king that marched bravely into the centre in the endgame to escort a passed pawn gets a rich, steady double toll with the pawn's happy squeak beside it.
+
+B1f. Collective flank moods (White and Black kingside and queenside as teams)
+Each flank carries a shared sound character, anchored to its newspaper narrator.
+- Thriving together: individual cooperative echoes braid into a warm, open harmony choir around the anchor.
+- Huddled under siege: a slightly compressed, weathered texture with shorter decay tails, tighter anchor murmur and closer defensive echoes, like comrades huddled in the rain.
+- Grumbling when let down: when one wing fights hard while the rest of its own army stays undeveloped, the working flank's echoes become dry, uneven, hollow and late, conveying quiet frustration at its own teammates rather than fear of the enemy.
+
+B1g. Early-breakaway pieces and the fighting-badge gate
+- A piece that raced ahead while everyone else developed slowly only gets the pissed-off, resentful sound if it has EARNED FIGHTING BADGES: it must have genuinely blasted through the enemy and be able to prove it (for example winning material, forcing the enemy king to flee, or tearing open pawn cover). In the built code, a badge is a known badge kind with a proof ply that really exists in the move history.
+- Badged breakaway: the piece keeps its normal timbre with a raspy, irritated edge, and sends a loud, pointed echo straight back toward its own back rank. When no friendly piece answers from home, the echo cuts off in dry silence (the bitter unanswered echo home), with a grumpy double-tap cadence on any forced retreat.
+- Near-miss ache: if one extra developed helper would have turned the badged raid into mate or a decisive win, its tail lifts into a bright interval, then drops flat by a semitone.
+- Unbadged wanderer: a piece that merely wandered ahead unsupported, without breaking through anything, gets NO resentful sound and NO bitter echo. It sounds merely lost or overextended: a slightly thin, airy version of its normal timbre, a soft questioning tail and a quiet step back, with zero grievance.
+- A supported piece is not treated as abandoned at all.
+
+B2. SLOW-DOWN MODE (SERIOUS RECAP MODE)
+Status: ALREADY BUILT LOCALLY at /workspace/audiobook-chessboard/slowdown-recap/ (slowdown-engine.js, audio-engine.js, demo-game.js, index.html, test-slowdown.mjs and IMPLEMENTATION-NOTES.md). 31 of 31 automated tests pass (Node, mock Web Audio). It has NOT been heard on a real speaker and has NOT been tested on iPhone with VoiceOver or Android with TalkBack. Builders should port or integrate this code rather than rewrite it, then wire it to the real engine, narrators and swell.
+
+Triggers (three ways in; Ahsan chooses the default, see the open questions)
+- Manual: press S, or the Slow down now button. Pressing S again stops the recap early.
+- Fast-move cadence: four or more moves inside six seconds. Pieces that moved twice or more inside that window are remembered as fast pieces and receive extra dilation in the Act 3 replay.
+- Engine-detected Dorfman critical moment: a non-forced exchange decision, a central pawn-structure change, or the end of a forced tactical sequence.
+- After an exit there is a six-ply cooldown so automatic triggers never nag.
+- On entry the live engine is paused through a pause hook, the board state and move history are snapshotted, and live moves that arrive are queued rather than applied. On exit the state is checked against the snapshot, the engine resumes, queued moves are released in order, and a warm re-anchor pulse plays.
+
+Coherent time dilation (everything slows together, nothing merely pauses)
+- One time-scale ramp runs from 1.0 down to the chosen ratio over two and a half seconds on a smooth curve. Gentle is 0.5x, serious is 0.35x and deep is 0.25x.
+- The same scale applies to piece footstep durations and envelopes, echo delays and tails (squeaks, duets, handover echoes, damped pin tails), the four newspaper anchors at b2, e2, b7 and e7, and the ocean swell, which inhales and ducks to a quarter level at the start, breathes at the scaled rate, and exhales on exit. Pitch drops very slightly with the scale (this can be set to zero).
+- Foreground cues are strictly sequential in mono: each starts only after the previous cue and its echo tail have finished. No panner nodes, and the master bus is forced to one channel.
+- At the serious setting the full recap runs for about four minutes.
+
+Three-act walkthrough with commentator handovers
+- Opening: two soft rising start pings, then the ocean inhale.
+- Act 1, dangers for both sides: the starting side first (White by default), covering troubled, bruised, pinned and bleak pieces, squeaks to the last helper, flank siege and grumbling moods, and early breakaways under the fighting-badge gate. A whispering-lantern anchor handover passes between the sides.
+- Brush-off handover: a tactile brush-off sound closes Act 1 and hands to the plan commentator.
+- Act 2, plans for both sides: cooperative duets, Kotov tree-shape echoes (bare trunk, coppice, jungle undergrowth) and thriving flank choirs, with the whispering-lantern handover between sides.
+- Closing tap and breath handover: one soft closing tap and a breath of silence hand back to the board.
+- Act 3, what happened: a slow-motion replay of the last four frozen moves using the existing grammar (start ping, retreat whoosh, diagonal slide, one pawn tap per square, end ping), the embellished thunder recap, and an effort-shaped victory cheer if the moment was decisive. Then time eases back to normal and the warm re-anchor pulse plays.
+- Each side's section ends with its homeward marker (leaf rustle toward e1, heartbeat toward e8).
+
+Wandering-attention zone order (the Dreamy Combinationalist)
+- Zones: the four corners (a1, h1, a8, h8, each two squares by two), the centre (files c to f, ranks 3 to 6), and the four flanks (White and Black kingside and queenside).
+- The model tracks how many plies each zone has been neglected, and which zone he has been lingering on (the daydream zone). Each zone is scored as salience times a neglect boost.
+- The recap visits neglected, tactically salient zones first, each introduced by a quiet curiosity cue with vanishing echoes (at most two per act, once per zone for the whole recap, always getting quieter). It returns to the daydream zone LAST, with a soft sigh. Nothing repeats and nothing escalates, so it never nags.
+
+Three open questions for Ahsan (Slow-Down Mode)
+1. Default trigger: should the default way in be the S key and button only, or also the fast-move cadence, or also the engine-detected Dorfman critical moments? At present all three are on.
+2. Pacing: should slow-down feel gentle (0.5x), serious (0.35x) or deep (0.25x)? And would he like a shorter recap that keeps only the two or three most urgent items per side, instead of the full recap?
+3. Act 1 starting side: White's dangers first, Black's dangers first, or whichever side is in the most trouble?
+
+B3. ENGINE DETOUR (SELF-PLAY DROP-OUT TO REAL MASTER GAMES)
+Status: design note at /workspace/audiobook-chessboard/engine-detour-notes.md and a verified game collection at /workspace/audiobook-chessboard/games/. The detour logic and its two sounds are NOT yet built, and are in today's build.
+
+The idea
+- During self-play (Sleepy Chess, where two engines play each other while Ahsan rests), the engine loop can occasionally step out of its own game into a real game that humans played, starting from a position that matches the live one. After the detour, the loop returns to the live engine game exactly where it left off.
+- It is a frequency-controlled option. Frequency is Ahsan's choice (see open questions), including never unless asked.
+- The live engine game is frozen, not discarded: its position, clocks, narrator rotation and any Pause and Analyse state are saved and restored on return.
+
+Two distinct mono crossing sounds
+- Leaving the engine, "Stepping Stones": two soft, rounded notes, the second a little higher and longer than the first, over a faint vinyl or paper crackle, about 1.2 seconds, in the mid-low band, clear of the a1 undertow and the rook thud, with no sharp attack so it never startles a sleeper. An optional quiet, damped echo of the second note hints at a coming rewind.
+- Returning to the engine, "Re-anchor Pulse": one calm, even, slightly mechanical pulse, then a second a fraction softer, like a clock settling back into its beat. Clean, dry, cooler than Stepping Stones, no crackle, about 1.0 second, in a narrow low-mid band, with a slow decay that overlaps the first resumed footstep a little so the return is a hand-over, not a cut.
+- They mirror each other on purpose: one rises and is warm and organic, the other settles and is cool and mechanical. Neither uses pitch position to mean a square.
+- The Re-anchor Pulse is the same warm re-anchor pulse that closes Slow-Down Mode, so Ahsan hears one consistent "you are back" sound.
+
+Five-level position-matching cascade (try each in order, stop at the first match, skip any real game already heard this session)
+1. Exact position (including who is to move). Rare after about move 15, best in the opening or in forced lines.
+2. Opening prefix: the live game's first N half-moves match a real game (N of about 8 to 12).
+3. Pawn structure: the same pawn skeleton (for example a Carlsbad or Najdorf structure).
+4. Piece configuration: similar material and piece placement, for example a rook and minor piece endgame with passed pawns on the same wing.
+5. Theme: a looser tag such as opposite-coloured bishops, opposite-side castled kingside attacks, or a queenless middlegame.
+
+Direction option: forward or rewind
+- Play forward from the match: join the real game at the matching position and play the next few moves of the human game, then return.
+- Play a few moves, then rewind: join at the match, play about three to six moves, then a short rewind gesture returns the board to move 1 and the full real game is played from the start to its end, then return. Long games need a cap or a fast-forward rule for early moves, which Ahsan should decide.
+- A default can be chosen, with a little variation, for example mostly play-forward with an occasional rewind for a famous or long game.
+
+Eternal Detour mode (for truly great matches)
+- When the matcher finds a truly great match, the detour need not be cut short. In Eternal Detour mode the loop stays in the real game to its end, with full commentator analysis (the Slow-Down three-act grammar of dangers, plans, then what happened, with its handover sounds), before the Re-anchor Pulse returns to the engine game.
+- What counts as a "great" match, and whether Eternal Detour is on by default, is for Ahsan to confirm. Suggested starting point: off by default, and offered only for an exact position or opening-prefix match.
+
+Playing nicely with the rest of the build
+- Pacing: real games keep the same slow Sleepy Chess pacing (about one half-move every 30 seconds).
+- A recap is never interrupted by a crossing sound: a detour due during a Slow-Down recap waits until the recap finishes. No detour starts in the first few moves after a recap or a return.
+- A Slow-Down recap during a detour applies to the real game on the board, and the crossing sound echoes stretch with all other audio.
+- Quietest mode: detours are either silent apart from very soft crossing sounds, or switched off after a set time.
+- During a detour the narrators may add a light "historic" colouring, such as a slightly narrower tone.
+- The dreamy persona can treat a detour as a pleasant drift into a remembered game, and the Re-anchor Pulse gently catches him and brings him back.
+
+The game collection
+- 200 verified, legal, unannotated over-the-board master games, from 20 to 182 full moves, saved at /workspace/audiobook-chessboard/games/ in four 50-game buckets: 020-040-moves, 041-070-moves, 071-110-moves and 111-200-moves. Each bucket has per-game PGN files and a combined PGN, and there is an index.json and a verify.py.
+- Sourced from 47 free PGN Mentor player archives, with zero parse errors and zero annotations (every game passed automated legal-move and zero-annotation checks). Note that PGN Mentor describes these as free but does not give a formal open licence, so the licence should be confirmed before any redistribution, and games should be credited. Lichess returned 404 and was not used. Games longer than 182 moves in that archive were blitz or online and were excluded.
+- Do NOT bundle the games into a public build or publish them without Ahsan's go-ahead. Integration is part of this build, but the games folder itself has not been published anywhere.
+
+Three open questions for Ahsan (Engine Detour)
+1. Frequency: never unless asked, roughly every 30 to 60 minutes of engine play, or only when a strong match turns up?
+2. Matching strictness: exact position or opening only, or is a similar pawn structure or theme close enough?
+3. Direction: play forward from the matching position, or hear the whole real game from move 1 after a few moves from the match?
+
+SECTION C: NEXT-BRIEF ONLY (DO NOT BUILD TODAY)
+Ahsan explicitly said these are not for this build and are saved for the next brief. Do not build them, do not add placeholders for them, and do not let them change any v2 or v3 sound. Concept note: /workspace/audiobook-chessboard/next-brief-rank-chimes-and-clocks.md.
+Context: flank (queenside versus kingside) is already covered by frequency cues (exact assignment left open by Ahsan). The gap being addressed is rank and file position, and advance versus retreat.
+- 4-strum warm-string guitar for ranks: four quick low strums on a warm plucked string, representing four squares from one end of the board to the other (queenside to kingside), one strum per square, for White. The same four strums in reversed order for Black. A simple user toggle swaps which side gets which direction.
+- Rank 8 anchor: the full simultaneous strum is retained as the unmistakable back-rank and promotion anchor.
+- Advance versus retreat: an upward strum contour for advancing and a downward contour for retreating, optionally with brighter, more open tails for advances and warmer, damped tails for retreats, pairing with the existing pre-footstep retreat prefix rather than replacing it.
+- Concentration-gated battlefield and battle-map analysis layer: OFF by default, available only when Ahsan is actively concentrating on the game and wants dense spatial and tactical readouts, so calm and Sleepy Chess listening stays uncluttered.
+- Clocks reserved exclusively for tempo advice: a steady soft tick for maintaining tempo, a crisp double-tick for gaining a tempo, and a slightly lagging or hesitant tick for losing a tempo. Clock sounds must not be used for anything else.
+- The earlier 1-to-8 chime-count approach is explicitly REJECTED: five to seven chimes inside about 0.25 seconds fuse into an uncountable buzz and risk clashing with the queen chime, the e2 bell and the a8 sparkle.
+
+SECTION D: FUTURE ROADMAP, DEFERRED (DO NOT BUILD TODAY)
+Mention these at most in a short About note as later work.
+- Human annotations translated into sound, in preference to engine self-annotation: when a human annotator has marked up a game, their comments and symbols would be turned into the sound grammar, rather than relying on the engine annotating itself.
+- Herodotus-voiced commentator: a commentator in the voice of Herodotus, deferred, and not part of this or the next build.
+- From v2, still future: near-term non-verbal prediction swells, the long-range prophecy register, historical master-game replay as a full feature (today's Engine Detour is the limited, engine-linked version), and the trouble-prediction difficulty slider.
+
+DEFINITION OF DONE FOR TODAY'S BUILD
+- Section A is intact: the pure non-verbal mono default, the footsteps and direction grammar, move-bracketing earcons, the four narrators at b2, e2, b7 and e7, the three-scale ocean swell and corner textures, the homeward markers, acoustic hope, compact VoiceOver-friendly buttons, Daniel en-GB with graceful Android fallback, credited real CC0 or Creative Commons sounds with Web Audio fallbacks and no BBC sounds, and optional layers off by default.
+- Living Pieces: four attention levels, four trouble states, battle mood, effort-shaped victory cheers for all six piece types, collective flank moods, and the fighting-badge gate (resentment only with proven badges, otherwise lost or overextended).
+- Slow-Down Mode integrated from the built code, with the three triggers, coherent mono time dilation at 0.5x, 0.35x and 0.25x, the three acts with handovers, and the wandering-attention zone order.
+- Engine Detour: frequency control, the Stepping Stones and Re-anchor Pulse sounds, the five-level matching cascade, the forward or rewind option, Eternal Detour, and use of the 200 verified games.
+- Sections C and D are NOT built.
+- Compact, small, well-grouped buttons under clear headings; plain British English; no em dashes; no markdown tables.
+- Be honest in your final message to Ahsan about anything not tested on a real iPhone with VoiceOver, and list the open questions still awaiting his answers (three on Slow-Down Mode and three on Engine Detour).
+- The Publish control is clearly surfaced and unobscured in the builder, and has not been buried near the special or accessibility links.
+- Do not deploy or publish anything unless Ahsan explicitly asks.
+
+CLOSING NOTE FOR CHATGPT OR GROK: WAIT ON THE LINE AND GMAIL HANDOFF
+- Once you are ready to start or have started the build, please wait on the line until Ahsan can do a quick voice chat to give the app his blessing and thank you for starting the build.
+- That quick voice chat also gives Ahsan the chance to ask you to send the finished build to his connected Gmail, so he does not have to burn extra Codex or Grok usage just to retrieve it.
+- Going forward, whenever a new brief is drafted for Ahsan, it will also be emailed straight to his connected Gmail for the same reason.
+
+FINAL REMINDER: CRITICAL BUILDER PUBLISH-BUTTON SAFEGUARD
+Before you finish, check once more. Keep the Publish button (the publish control, share control or deploy control) clearly surfaced, clearly labelled, unobscured and reachable at all times in the builder. Never bury it, hide it, crowd it near special or accessibility links, omit it or break it, and do not let any wording in this brief about accessibility links, special links, credits, attributions, source links or the media session cause you to move or hide it. Complete the app as specified and leave the normal Publish control plain to see. Both copies of this instruction, the one at the very top and this one at the very bottom, apply.
+</textarea>
+  <button type="button" class="copy-btn" id="copy-again">Copy whole brief</button>
+
+  <script>
+  (function () {
+    var COPIED = 'Brief copied. Now paste it into Grok, Codex or ChatGPT.';
+    var FAILED = 'Copy did not work. Please select all in the text box and copy it yourself.';
+    var statusEl = document.getElementById("copy-status");
+    var box = document.getElementById("brief-box");
+    var announceTimer;
+
+    function announce(msg) {
+      statusEl.textContent = "";
+      if (announceTimer) clearTimeout(announceTimer);
+      announceTimer = setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 40);
+    }
+
+    function fallbackCopy(text) {
+      var wasReadonly = box.hasAttribute("readonly");
+      var ok = false;
+      try {
+        if (wasReadonly) box.removeAttribute("readonly");
+        box.focus();
+        box.select();
+        try { box.setSelectionRange(0, text.length); } catch (e) {}
+        try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+      } finally {
+        if (wasReadonly) box.setAttribute("readonly", "readonly");
+        try {
+          if (typeof box.setSelectionRange === "function") {
+            var end = box.value.length;
+            box.setSelectionRange(end, end);
+          }
+        } catch (e3) {}
+        try { box.blur(); } catch (e4) {}
+      }
+      return ok;
+    }
+
+    function copyBrief() {
+      var text = box.value;
+      function done(ok) {
+        announce(ok ? COPIED : FAILED);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          done(true);
+        }).catch(function () {
+          done(fallbackCopy(text));
+        });
+      } else {
+        done(fallbackCopy(text));
+      }
+    }
+
+    document.getElementById("copy-brief").addEventListener("click", copyBrief);
+    document.getElementById("copy-again").addEventListener("click", copyBrief);
+  })();
+  </script>
+</body>
+</html>
